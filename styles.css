@@ -1,0 +1,22 @@
+div {
+    background-color: lightblue;
+}
+
+.main {
+    background-color: red;
+    float: left;
+    width: 70%;
+    border: black 2px solid;
+}
+
+.sidebar {
+    background-color: lightpink;
+    float: right;
+    width: 29%;
+}
+
+.footer {
+    background-color: green;
+    clear: both;
+    margin-top: 24px;
+}
